@@ -15,7 +15,7 @@ The goal of this project is to migrate existing Apache Thrift-based services in 
 ## What you will find here
 
 In this repository, I am adding:
-- My GSoC 2026 project proposal
+- My GSoC 2026 project proposal (I have redacted my personal information, keeping the section blank while keeping the title intact).
 - Design discussions and technical notes related to the migration
 - Supporting documentation and references used during the project
 - Updates and changes as the project progresses
